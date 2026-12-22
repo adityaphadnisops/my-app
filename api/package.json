@@ -1,0 +1,14 @@
+{
+  "name": "my-tasks-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Task API for the My Tasks starter",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "pg": "^8.13.1"
+  }
+}
